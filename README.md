@@ -1,3 +1,5 @@
+> **Deprecated.** This repository is archived and no longer maintained. It is kept read-only for reference.
+
 # OpenHosting - Docker Container Hosting Service
 
 A simple, self-hosted Docker container management platform built with Ivy Framework that allows users to deploy and manage Docker containers through a web interface with GitHub integration.
